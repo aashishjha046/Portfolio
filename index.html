@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <title>Aashish Kumar Jha | Physiotherapist in Kathmandu, Nepal</title>
-<meta name="description" content="Aashish Kumar Jha is a clinical physiotherapist in Kathmandu &amp; Bhaktapur, Nepal. Neuro &amp; pediatric rehabilitation, sensory integration, IEP goal planning, back/neck/knee pain, stroke &amp; sports injury rehab. Online video consultation via WhatsApp &amp; Google Meet. BPT 2024, NHPC Reg. No. A-2345-PHY." />
-<meta name="keywords" content="Aashish Kumar Jha, Aashish Jha physiotherapist, physiotherapist Kathmandu, physiotherapist Bhaktapur, physiotherapy Nepal, clinical physiotherapist, neuro rehabilitation Kathmandu, pediatric physiotherapist Nepal, sensory integration therapy, IEP goal planning, stroke rehabilitation, back pain physiotherapy, neck pain, knee pain, sports injury rehabilitation, vestibular rehabilitation, TMD jaw pain, online physiotherapy consultation Nepal, online consultation physiotherapist, telehealth physiotherapy" />
+<meta name="description" content="Aashish Kumar Jha is a clinical physiotherapist in Kathmandu &amp; Bhaktapur, Nepal. Neuro &amp; pediatric rehabilitation, sensory integration therapy for children with autism, Down syndrome and developmental delay, IEP goal planning, back/neck/knee pain, stroke &amp; sports injury rehab. Online video consultation via WhatsApp &amp; Google Meet. BPT 2024, NHPC Reg. No. A-2345-PHY." />
+<meta name="keywords" content="Aashish Kumar Jha, Aashish Jha physiotherapist, physiotherapist Kathmandu, physiotherapist Bhaktapur, physiotherapy Nepal, clinical physiotherapist, neuro rehabilitation Kathmandu, pediatric physiotherapist Nepal, sensory integration therapy, sensory integration therapy for autism, Down syndrome physiotherapy, children sensory issues, IEP goal planning, stroke rehabilitation, back pain physiotherapy, neck pain, knee pain, sports injury rehabilitation, vestibular rehabilitation, TMD jaw pain, online physiotherapy consultation Nepal, online consultation physiotherapist, telehealth physiotherapy" />
 <meta name="author" content="Aashish Kumar Jha" />
 <meta name="robots" content="index, follow" />
 <meta name="googlebot" content="index, follow" />
@@ -57,7 +57,7 @@
     "credentialCategory": "NHPC Registration",
     "identifier": "A-2345-PHY"
   },
-  "knowsAbout": ["Physiotherapy", "Neuro rehabilitation", "Pediatric rehabilitation", "Sensory integration", "IEP goal planning", "Stroke rehabilitation", "Sports injury rehabilitation", "Vestibular rehabilitation", "Temporomandibular disorder (TMD)"],
+  "knowsAbout": ["Physiotherapy", "Neuro rehabilitation", "Pediatric rehabilitation", "Sensory integration therapy", "Autism", "Down syndrome", "Developmental delay", "IEP goal planning", "Stroke rehabilitation", "Sports injury rehabilitation", "Vestibular rehabilitation", "Temporomandibular disorder (TMD)"],
   "knowsLanguage": ["Maithili", "Nepali", "Hindi", "English"],
   "sameAs": ["https://www.linkedin.com/in/aashish-jha-pt"]
 }
@@ -516,6 +516,48 @@
   .online-book .book-alt{position:relative; z-index:1; text-align:center; margin-top:12px; font-size:.9rem; opacity:.92}
   .online-book .book-alt a{color:#fff; font-weight:700}
 
+
+  /* ---------- Sensory integration (featured) ---------- */
+  .sensory-panel{display:grid; grid-template-columns:1.05fr .95fr; gap:16px; align-items:stretch}
+  @media (max-width: 880px){ .sensory-panel{grid-template-columns:1fr} }
+  .sensory-main{
+    background:linear-gradient(150deg, #05332c, #0b6e5d); color:#fff; border-radius:26px;
+    box-shadow:var(--shadow); padding:32px; position:relative; overflow:hidden;
+    display:flex; flex-direction:column;
+  }
+  .sensory-main::after{content:""; position:absolute; right:-80px; bottom:-110px; width:280px; height:280px; border-radius:50%; border:36px solid rgba(255,255,255,.11); pointer-events:none}
+  .sensory-main .label{color:#bff0e4}
+  .sensory-main .label::before{background:#7fe3cb}
+  .sensory-main h2{color:#fff; position:relative; z-index:1}
+  .sensory-main > p{color:#d7eae4; margin-top:12px; position:relative; z-index:1; max-width:54ch}
+  .sensory-main > p strong{color:#fff}
+  .sensory-who{display:flex; flex-wrap:wrap; gap:8px; list-style:none; margin:20px 0 0; padding:0; position:relative; z-index:1}
+  .sensory-who li{
+    background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.34); color:#fff;
+    font-size:.9rem; font-weight:700; padding:9px 14px; border-radius:999px;
+  }
+  .sensory-cta{display:flex; flex-wrap:wrap; gap:10px; margin-top:auto; padding-top:26px; position:relative; z-index:1}
+  .sensory-side{display:grid; gap:16px}
+  .sensory-card{padding:24px 26px}
+  .sensory-card h3{margin-bottom:12px}
+  .sensory-card > p{color:var(--ink-2); font-size:.95rem}
+  .sensory-card > p strong{color:var(--ink)}
+  .signs-list{list-style:none; margin:0; padding:0; display:grid; gap:10px; color:var(--ink-2); font-size:.95rem}
+  .signs-list li{display:flex; gap:11px; align-items:flex-start}
+  .signs-list li::before{
+    content:""; flex:none; width:20px; height:20px; margin-top:2px; border-radius:50%;
+    background:var(--gold-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b7791f' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 5v8M12 17.5v.5'/%3E%3C/svg%3E") center/12px no-repeat;
+  }
+  .how-list{list-style:none; margin:0; padding:0; display:grid; gap:16px}
+  .how-list li{display:flex; gap:14px; align-items:flex-start}
+  .how-icon{
+    flex:none; width:46px; height:46px; border-radius:13px; background:var(--teal-soft); display:grid; place-items:center;
+  }
+  .how-icon svg{width:24px; height:24px; stroke:var(--teal); fill:none; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+  .how-list strong{display:block; color:var(--ink); font-size:.98rem}
+  .how-list span{color:var(--muted); font-size:.93rem}
+  @media (max-width: 560px){ .sensory-main{padding:26px 20px} .sensory-card{padding:22px 20px} }
+
   /* Reveal */
   .reveal{opacity:0; transform:translateY(18px); transition:opacity .65s ease, transform .65s cubic-bezier(.22,.61,.36,1)}
   .reveal.in{opacity:1; transform:none}
@@ -576,6 +618,7 @@
       </button>
       <nav class="main-nav" id="mainNav" aria-label="Main navigation">
         <a href="#about" data-nav="about">About</a>
+        <a href="#sensory" data-nav="sensory">Sensory</a>
         <a href="#services" data-nav="services">Treatments</a>
         <a href="#patients" data-nav="patients">For patients</a>
         <a href="#online" data-nav="online">Online</a>
@@ -599,8 +642,8 @@
         <p class="hero-lede">
           Bachelor of Physiotherapy (BPT) graduate of 2024 and <strong>University Topper at RGUHS</strong>,
           practising in Kathmandu and Bhaktapur. I help people recover from back, neck and knee pain,
-          stroke, surgery and sports injuries — and support children with <strong>autism, cerebral palsy and
-          developmental delay</strong> through sensory integration therapy and individualised IEP goals.
+          stroke, surgery and sports injuries — and support children with <strong>autism, Down syndrome, cerebral palsy and
+          developmental delay</strong> — especially children with sensory issues — through <strong>sensory integration therapy</strong> and individualised IEP goals.
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="tel:+9779701525937">
@@ -668,8 +711,8 @@
             Every treatment begins with a proper assessment, so the plan fits the person, not just the diagnosis.
           </p>
           <p>
-            At <strong>SSNS Inclusive School, Hadigaun</strong>, I work with children with <strong>autism, cerebral palsy
-            and developmental delay</strong>. My school-based practice combines <strong>sensory integration therapy</strong> —
+            At <strong>SSNS Inclusive School, Hadigaun</strong>, I work with children with <strong>autism, Down syndrome, cerebral palsy
+            and developmental delay</strong>, especially children who have <strong>sensory issues</strong>. My school-based practice combines <strong>sensory integration therapy</strong> —
             vestibular and proprioceptive input to build body awareness, balance, attention and joint attention — with
             <strong>IEP goal planning</strong>: setting individual goals for each child, breaking them into monthly activity
             plans, and reviewing progress together with teachers, behaviour therapists and parents.
@@ -690,7 +733,7 @@
               <li>Pediatric rehabilitation</li><li>Post-surgery rehabilitation</li>
               <li>Sports injury</li><li>Vestibular rehabilitation</li><li>TMD / jaw pain</li>
               <li>Sensory integration</li><li>IEP goal planning</li>
-              <li>Autism</li><li>Cerebral palsy</li><li>Developmental delay</li>
+              <li>Autism</li><li>Down syndrome</li><li>Cerebral palsy</li><li>Developmental delay</li>
             </ul>
           </div>
           <div class="card approach-card reveal">
@@ -715,6 +758,78 @@
               autism and developmental delay, and how vestibular and proprioceptive input supports attention,
               joint attention and participation in inclusive classrooms. I plan to pursue graduate research in this area.
             </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SENSORY INTEGRATION THERAPY -->
+  <section class="block" id="sensory">
+    <div class="wrap">
+      <div class="sensory-panel">
+        <div class="sensory-main reveal">
+          <span class="label">Special focus · Children</span>
+          <h2>Sensory Integration Therapy for children with sensory issues</h2>
+          <p>
+            Many children with <strong>autism, Down syndrome and developmental delay</strong> experience the world
+            differently through their senses — movement, touch, sound and body position can feel too much,
+            too little, or hard to organise. This affects balance, attention, play, learning and daily life.
+          </p>
+          <p>
+            At <strong>SSNS Inclusive School, Hadigaun</strong>, I work with these children through
+            <strong>sensory integration therapy</strong> — structured, play-based activities that help the brain
+            organise sensory input, so the child can feel calmer in their body, pay attention, join in with
+            others, and take part in school and home life with more confidence.
+          </p>
+          <ul class="sensory-who" aria-label="Children I support with sensory integration therapy">
+            <li>Autism</li>
+            <li>Down syndrome</li>
+            <li>Developmental delay</li>
+            <li>Cerebral palsy</li>
+            <li>Sensory processing difficulties</li>
+          </ul>
+          <div class="sensory-cta">
+            <a class="btn btn-whatsapp" href="https://wa.me/9779701525937?text=Hello%20Aashish%2C%20I%20would%20like%20to%20ask%20about%20sensory%20integration%20therapy%20for%20my%20child." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 9.5c.5 2.5 3 5 5.5 5.5l1-1.5 2.5 1c-.3 1.2-1.2 2-2.5 2C10.5 16.5 7.5 13.5 7.5 8.5c0-1.3.8-2.2 2-2.5l1 2.5L9 9.5z" fill="currentColor" stroke="none"/></svg>
+              Ask about therapy for my child
+            </a>
+            <a class="btn btn-outline-w" href="tel:+9779701525937">Call +977 9701525937</a>
+          </div>
+        </div>
+
+        <div class="sensory-side">
+          <div class="card sensory-card reveal">
+            <h3>Signs your child may have sensory issues</h3>
+            <ul class="signs-list">
+              <li>Seeks constant movement — spinning, jumping, crashing into things — or avoids movement and playground play</li>
+              <li>Covers ears at everyday sounds, or is distressed by touch, clothing, haircuts or certain textures</li>
+              <li>Poor balance and coordination, frequent falls, or difficulty with ball games and outdoor activities</li>
+              <li>Finds it hard to sit, pay attention, or join in play and classroom activities with other children</li>
+              <li>Uses too much or too little force — breaks things, bumps into people, or seems unaware of their body</li>
+            </ul>
+          </div>
+
+          <div class="card sensory-card reveal">
+            <h3>How the therapy works</h3>
+            <ul class="how-list">
+              <li>
+                <span class="how-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5a9.5 9.5 0 0 1 9.5 9.5M12 21.5A9.5 9.5 0 0 1 2.5 12M21.5 12a9.5 9.5 0 0 1-3.2 7M2.5 12a9.5 9.5 0 0 1 3.2-7"/></svg></span>
+                <span><strong>Vestibular input</strong><span>Graded movement and balance activities that help the child feel steady, safe and organised in space.</span></span>
+              </li>
+              <li>
+                <span class="how-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/></svg></span>
+                <span><strong>Proprioceptive input</strong><span>Pushing, pulling, carrying and resistance activities through muscles and joints that build body awareness and calm, controlled movement.</span></span>
+              </li>
+              <li>
+                <span class="how-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5M16.5 5.4a3.2 3.2 0 0 1 0 5.9M18.6 15.4c1.1.8 1.9 2.4 2.2 4.6"/></svg></span>
+                <span><strong>Attention &amp; joint attention</strong><span>Activities designed to grow focus, eye contact, turn-taking and shared play — the building blocks of learning and communication.</span></span>
+              </li>
+              <li>
+                <span class="how-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="m3.5 5.5 1.2 1.2L7 4.4M3.5 11.5l1.2 1.2L7 10.4M3.5 17.5l1.2 1.2L7 16.4"/></svg></span>
+                <span><strong>IEP goals, reviewed monthly</strong><span>Each child gets individual IEP goals, broken into monthly activity plans and reviewed with teachers, behaviour therapists and parents — so progress is visible, step by step.</span></span>
+              </li>
+            </ul>
           </div>
         </div>
       </div>
@@ -756,14 +871,14 @@
         <article class="svc reveal" data-cat="neuro">
           <div class="svc-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="6" r="3"/><path d="M12 9v5M8 21l2-5M16 21l-2-5M6 12l3-1M18 12l-3-1"/></svg></div>
           <h3>Pediatric rehabilitation</h3>
-          <p>Physiotherapy for children with autism, cerebral palsy and developmental delay, including at SSNS Inclusive School — supporting development, movement, posture and participation in daily school life.</p>
+          <p>Physiotherapy for children with autism, Down syndrome, cerebral palsy and developmental delay, including at SSNS Inclusive School — supporting development, movement, posture and participation in daily school life.</p>
           <span class="svc-tag">Neuro &amp; pediatric</span>
         </article>
 
         <article class="svc reveal" data-cat="neuro">
           <div class="svc-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5a9.5 9.5 0 0 1 9.5 9.5M12 21.5A9.5 9.5 0 0 1 2.5 12M21.5 12a9.5 9.5 0 0 1-3.2 7M2.5 12a9.5 9.5 0 0 1 3.2-7"/></svg></div>
           <h3>Sensory integration therapy</h3>
-          <p>Vestibular and proprioceptive activities that help children organise sensory input — building body awareness, balance, attention and joint attention for learning and play.</p>
+          <p>For children with sensory issues — including autism, Down syndrome and developmental delay. Vestibular and proprioceptive activities help them organise sensory input, building body awareness, balance, attention and joint attention for learning and play.</p>
           <span class="svc-tag">Neuro &amp; pediatric</span>
         </article>
 
@@ -872,7 +987,7 @@
         </div>
         <div class="card patient-card reveal">
           <h3>For parents &amp; families</h3>
-          <p>If your child has <strong>autism, cerebral palsy or developmental delay</strong>, the first step is understanding how they move, play and respond to sensory input. From there we set <strong>individual IEP goals</strong> together and break them into monthly activities you and the school can follow.</p>
+          <p>If your child has <strong>autism, Down syndrome, cerebral palsy or developmental delay</strong> — especially with sensory issues —, the first step is understanding how they move, play and respond to sensory input. From there we set <strong>individual IEP goals</strong> together and break them into monthly activities you and the school can follow.</p>
           <p>I explain everything in <strong>Maithili, Nepali, Hindi or English</strong> — whichever your family is most comfortable with.</p>
           <div class="patient-cta">
             <a class="btn btn-whatsapp" href="https://wa.me/9779701525937?text=Hello%20Aashish%2C%20I%20would%20like%20to%20ask%20about%20a%20physiotherapy%20appointment." target="_blank" rel="noopener">
@@ -953,7 +1068,7 @@
           <div class="t-card">
             <div class="t-top"><h3>Physiotherapist<span class="now-pill">Current</span></h3><span class="t-date">November — Present</span></div>
             <p class="t-org">SSNS Inclusive School · Hadigaun, Kathmandu</p>
-            <p class="desc">Sensory integration therapy and IEP goal planning for children with autism, cerebral palsy and developmental delay — vestibular and proprioceptive work for attention and joint attention, with monthly activity plans reviewed alongside teachers and behaviour therapists.</p>
+            <p class="desc">Sensory integration therapy and IEP goal planning for children with autism, Down syndrome, cerebral palsy and developmental delay, especially children with sensory issues — vestibular and proprioceptive work for attention and joint attention, with monthly activity plans reviewed alongside teachers and behaviour therapists.</p>
           </div>
         </div>
 
@@ -1144,7 +1259,7 @@
   <div class="wrap footer-inner">
     <span>© Aashish Kumar Jha · Physiotherapist · NHPC Reg. No. A-2345-PHY</span>
     <span>
-      <a href="#about">About</a> · <a href="#services">Treatments</a> · <a href="#patients">For patients</a> · <a href="#online">Online consultation</a> · <a href="#certificates">Certificates</a> · <a href="data:application/octet-stream;base64,JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFs2IDAgUiA4IDAgUl0gL0NvdW50IDIgPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAvSGVsdmV0aWNhID4+CmVuZG9iago0IDAgb2JqCjw8IC9UeXBlIC9Gb250IC9TdWJ0eXBlIC9UeXBlMSAvQmFzZUZvbnQgL0hlbHZldGljYS1Cb2xkID4+CmVuZG9iago1IDAgb2JqCjw8IC9UeXBlIC9Gb250IC9TdWJ0eXBlIC9UeXBlMSAvQmFzZUZvbnQgL0hlbHZldGljYS1PYmxpcXVlID4+CmVuZG9iago2IDAgb2JqCjw8IC9UeXBlIC9QYWdlIC9QYXJlbnQgMiAwIFIgL01lZGlhQm94IFswIDAgNTk1LjI4IDg0MS44OV0gL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgMyAwIFIgL0YyIDQgMCBSIC9GMyA1IDAgUiA+PiA+PiAvQ29udGVudHMgNyAwIFIgPj4KZW5kb2JqCjcgMCBvYmoKPDwgL0xlbmd0aCA0ODk5ID4+CnN0cmVhbQpCVCAvRjIgMjYgVGYgMC4wMyAwLjMyIDAuMjggcmcgNTIuMCA3OTMuOSBUZCAoQWFzaGlzaCBLdW1hciBKaGEpIFRqIEVUCkJUIC9GMiAxMS41IFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNzYxLjkgVGQgKENsaW5pY2FsIFBoeXNpb3RoZXJhcGlzdCAtIE5ldXJvLCBQZWRpYXRyaWMgJiBNdXNjdWxvc2tlbGV0YWwgUmVoYWJpbGl0YXRpb24pIFRqIEVUCkJUIC9GMSAxMCBUZiAwLjM2IDAuNDUgMC40MyByZyA1Mi4wIDc0Mi45IFRkIChLb3Rlc2h3b3IsIEthdGhtYW5kdSwgTmVwYWwgIHwgICs5NzcgOTcwMTUyNTkzNyAgfCAgYWFzaGlzaGpoYTA0NkBnbWFpbC5jb20pIFRqIEVUCkJUIC9GMSAxMCBUZiAwLjM2IDAuNDUgMC40MyByZyA1Mi4wIDcyNy45IFRkIChsaW5rZWRpbi5jb20vaW4vYWFzaGlzaC1qaGEtcHQgIHwgIE5IUEMgUmVnaXN0cmF0aW9uIE5vLiBBLTIzNDUtUEhZKSBUaiBFVAowLjAzIDAuMzIgMC4yOCBSRyAyIHcgNTIgNzA4LjkgbSA1NDMuMjggNzA4LjkgbCBTCkJUIC9GMiAxMSBUZiAwLjAzIDAuMzIgMC4yOCByZyA1Mi4wIDY4Mi45IFRkIChQUk9GRVNTSU9OQUwgUFJPRklMRSkgVGogRVQKMC44NSAwLjkwIDAuODggUkcgMC44IHcgNTIgNjc0LjkgbSA1NDMuMjggNjc0LjkgbCBTCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNjU4LjkgVGQgKENsaW5pY2FsIHBoeXNpb3RoZXJhcGlzdCBhbmQgQmFjaGVsb3Igb2YgUGh5c2lvdGhlcmFweSBcKEJQVFwpIGdyYWR1YXRlIG9mIDIwMjQgZnJvbSBBY2hhcnlhKSBUaiBFVApCVCAvRjEgMTAuMyBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDY0NC43IFRkIChJbnN0aXR1dGUgb2YgSGVhbHRoIFNjaWVuY2VzIFwoQUlIU1wpLCBSYWppdiBHYW5kaGkgVW5pdmVyc2l0eSBvZiBIZWFsdGggU2NpZW5jZXMgXChSR1VIU1wpLCB3aGVyZSBJKSBUaiBFVApCVCAvRjEgMTAuMyBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDYzMC41IFRkICh3YXMgYSBVbml2ZXJzaXR5IFRvcHBlciBhbmQgRGVwYXJ0bWVudCBUb3BwZXIuIEN1cnJlbnRseSBwcmFjdGlzaW5nIGF0IE5lbyBIZWFsdGggQ2xpbmljLCkgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCA2MTYuMyBUZCAoTG9raGFudGhhbGkgXChCaGFrdGFwdXJcKSBhbmQgU1NOUyBJbmNsdXNpdmUgU2Nob29sLCBIYWRpZ2F1biBcKEthdGhtYW5kdVwpLCB3aXRoIGVhcmxpZXIgaG9zcGl0YWwpIFRqIEVUCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNjAyLjEgVGQgKGFuZCBzcGVjaWFsaXN0LWNlbnRyZSBleHBlcmllbmNlIGluIEJlbmdhbHVydSwgSW5kaWEuKSBUaiBFVApCVCAvRjEgMTAuMyBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDU4Mi45IFRkIChNeSBwcmFjdGljZSBjb3ZlcnMgYmFjaywgbmVjayBhbmQga25lZSBwYWluLCBzdHJva2UgYW5kIG5ldXJvIHJlaGFiaWxpdGF0aW9uLCBwb3N0LXN1cmdlcnkgYW5kKSBUaiBFVApCVCAvRjEgMTAuMyBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDU2OC43IFRkIChzcG9ydHMgaW5qdXJ5IHJlaGFiaWxpdGF0aW9uLCB2ZXN0aWJ1bGFyIHJlaGFiaWxpdGF0aW9uLCBhbmQgVE1EIFwoamF3IHBhaW5cKS4gQXQgU1NOUyBJbmNsdXNpdmUpIFRqIEVUCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNTU0LjUgVGQgKFNjaG9vbCBJIHN1cHBvcnQgY2hpbGRyZW4gd2l0aCBhdXRpc20sIGNlcmVicmFsIHBhbHN5IGFuZCBkZXZlbG9wbWVudGFsIGRlbGF5IHRocm91Z2ggc2Vuc29yeSkgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCA1NDAuMyBUZCAoaW50ZWdyYXRpb24gdGhlcmFweSBhbmQgaW5kaXZpZHVhbGlzZWQgSUVQIGdvYWwgcGxhbm5pbmcuKSBUaiBFVApCVCAvRjIgMTEgVGYgMC4wMyAwLjMyIDAuMjggcmcgNTIuMCA1MTEuMSBUZCAoUFJPRkVTU0lPTkFMIEVYUEVSSUVOQ0UpIFRqIEVUCjAuODUgMC45MCAwLjg4IFJHIDAuOCB3IDUyIDUwMy4xIG0gNTQzLjI4IDUwMy4xIGwgUwpCVCAvRjIgMTAuOCBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDQ4NS4xIFRkIChQaHlzaW90aGVyYXBpc3QgLSBOZW8gSGVhbHRoIENsaW5pYywgTG9raGFudGhhbGksIEJoYWt0YXB1cikgVGogRVQKQlQgL0YzIDkuNSBUZiAwLjY1IDAuNDUgMC4wOCByZyA1Mi4wIDQ3MC42IFRkIChBcHJpbCAtIFByZXNlbnQpIFRqIEVUCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNDU1LjYgVGQgKE91dHBhdGllbnQgcGh5c2lvdGhlcmFweSBmb3IgbXVzY3Vsb3NrZWxldGFsIHBhaW4sIG5ldXJvbG9naWNhbCBjb25kaXRpb25zLCBwb3N0LXN1cmdlcnkpIFRqIEVUCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNDQxLjQgVGQgKHJlY292ZXJ5IGFuZCBzcG9ydHMgaW5qdXJpZXMsIHdpdGggaW5kaXZpZHVhbGlzZWQgdHJlYXRtZW50IHBsYW5zIGFuZCBob21lIGV4ZXJjaXNlIGd1aWRhbmNlLikgVGogRVQKQlQgL0YyIDEwLjggVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCA0MjAuMiBUZCAoUGh5c2lvdGhlcmFwaXN0IC0gU1NOUyBJbmNsdXNpdmUgU2Nob29sLCBIYWRpZ2F1biwgS2F0aG1hbmR1KSBUaiBFVApCVCAvRjMgOS41IFRmIDAuNjUgMC40NSAwLjA4IHJnIDUyLjAgNDA1LjcgVGQgKE5vdmVtYmVyIC0gUHJlc2VudCkgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCAzOTAuNyBUZCAoU2Vuc29yeSBpbnRlZ3JhdGlvbiB0aGVyYXB5IGFuZCBJRVAgZ29hbCBwbGFubmluZyBmb3IgY2hpbGRyZW4gd2l0aCBhdXRpc20sIGNlcmVicmFsIHBhbHN5IGFuZCkgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCAzNzYuNSBUZCAoZGV2ZWxvcG1lbnRhbCBkZWxheS4gVmVzdGlidWxhciBhbmQgcHJvcHJpb2NlcHRpdmUgd29yayBmb3IgYm9keSBhd2FyZW5lc3MsIGJhbGFuY2UsIGF0dGVudGlvbikgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCAzNjIuMyBUZCAoYW5kIGpvaW50IGF0dGVudGlvbiwgd2l0aCBtb250aGx5IGFjdGl2aXR5IHBsYW5zIHJldmlld2VkIGFsb25nc2lkZSB0ZWFjaGVycywgYmVoYXZpb3VyKSBUaiBFVApCVCAvRjEgMTAuMyBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDM0OC4xIFRkICh0aGVyYXBpc3RzIGFuZCBwYXJlbnRzLikgVGogRVQKQlQgL0YyIDEwLjggVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCAzMjYuOSBUZCAoUGh5c2lvdGhlcmFwaXN0IC0gTmVvIEhlYWx0aCBDbGluaWMsIE5heGFsLCBLYXRobWFuZHUpIFRqIEVUCkJUIC9GMyA5LjUgVGYgMC42NSAwLjQ1IDAuMDggcmcgNTIuMCAzMTIuNCBUZCAoTm92ZW1iZXIgLSBNYXJjaCkgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCAyOTcuNCBUZCAoQ2xpbmljLWJhc2VkIGFzc2Vzc21lbnQgYW5kIHRyZWF0bWVudCBhY3Jvc3MgcGFpbiwgbmV1cm8gYW5kIHBvc3Qtc3VyZ2ljYWwgY2FzZXMuKSBUaiBFVApCVCAvRjIgMTAuOCBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDI3Ni4yIFRkIChBc3Npc3RhbnQgUGh5c2lvdGhlcmFwaXN0IC0gUFJTIE5ldXJvc2NpZW5jZSwgQmVuZ2FsdXJ1LCBJbmRpYSkgVGogRVQKQlQgL0YzIDkuNSBUZiAwLjY1IDAuNDUgMC4wOCByZyA1Mi4wIDI2MS43IFRkICgxMSBKdW4gMjAyNSAtIDExIEp1bCAyMDI1KSBUaiBFVApCVCAvRjEgMTAuMyBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDI0Ni43IFRkIChOZXVyb2xvZ2ljYWwgcmVoYWJpbGl0YXRpb24gaW4gYSBzcGVjaWFsaXN0IG5ldXJvc2NpZW5jZSBzZXR0aW5nLikgVGogRVQKQlQgL0YyIDEwLjggVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCAyMjUuNSBUZCAoUGh5c2lvdGhlcmFweSBBc3Npc3RhbnQgLSBGb3J0aXMgTXVsdGkgU3BlY2lhbHR5IEhvc3BpdGFsLCkgVGogRVQKQlQgL0YyIDEwLjggVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCAyMTEuMCBUZCAoQmVuZ2FsdXJ1LCBJbmRpYSkgVGogRVQKQlQgL0YzIDkuNSBUZiAwLjY1IDAuNDUgMC4wOCByZyA1Mi4wIDE5Ni41IFRkICgxMCBNYXIgMjAyNSAtIDkgSnVuIDIwMjUpIFRqIEVUCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgMTgxLjUgVGQgKElucGF0aWVudCBhbmQgb3V0cGF0aWVudCBwaHlzaW90aGVyYXB5IHN1cHBvcnQgaW4gYSBtdWx0aS1zcGVjaWFsdHkgaG9zcGl0YWwuKSBUaiBFVApCVCAvRjIgMTAuOCBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDE2MC4zIFRkIChQaHlzaW90aGVyYXB5IEFzc2lzdGFudCAtIFN0LiBUaGVyZXNhIEhvc3BpdGFsLCBCZW5nYWx1cnUsKSBUaiBFVApCVCAvRjIgMTAuOCBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDE0NS44IFRkIChJbmRpYSkgVGogRVQKQlQgL0YzIDkuNSBUZiAwLjY1IDAuNDUgMC4wOCByZyA1Mi4wIDEzMS4zIFRkICgxMCBKYW4gMjAyNSAtIDkgTWFyIDIwMjUpIFRqIEVUCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgMTE2LjMgVGQgKEhvc3BpdGFsIHBoeXNpb3RoZXJhcHkgY2FyZSBhY3Jvc3Mgd2FyZHMgYW5kIG91dHBhdGllbnQgY2FzZXMuKSBUaiBFVApCVCAvRjIgMTEgVGYgMC4wMyAwLjMyIDAuMjggcmcgNTIuMCA4Ny4xIFRkIChFRFVDQVRJT04pIFRqIEVUCjAuODUgMC45MCAwLjg4IFJHIDAuOCB3IDUyIDc5LjEgbSA1NDMuMjggNzkuMSBsIFMKQlQgL0YxIDguNSBUZiAwLjM2IDAuNDUgMC40MyByZyA1MiAzMCBUZCAoQWFzaGlzaCBLdW1hciBKaGEgLSBOSFBDIFJlZy4gTm8uIEEtMjM0NS1QSFkpIFRqIEVUCkJUIC9GMSA4LjUgVGYgMC4zNiAwLjQ1IDAuNDMgcmcgNTAzLjI4IDMwIFRkIChQYWdlIDEgb2YgMikgVGogRVQKZW5kc3RyZWFtCmVuZG9iago4IDAgb2JqCjw8IC9UeXBlIC9QYWdlIC9QYXJlbnQgMiAwIFIgL01lZGlhQm94IFswIDAgNTk1LjI4IDg0MS44OV0gL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgMyAwIFIgL0YyIDQgMCBSIC9GMyA1IDAgUiA+PiA+PiAvQ29udGVudHMgOSAwIFIgPj4KZW5kb2JqCjkgMCBvYmoKPDwgL0xlbmd0aCAyNzY1ID4+CnN0cmVhbQpCVCAvRjIgMTAuOCBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDc5MS45IFRkIChCYWNoZWxvciBvZiBQaHlzaW90aGVyYXB5IFwoQlBUXCkgLSBBY2hhcnlhIEluc3RpdHV0ZSBvZiBIZWFsdGgpIFRqIEVUCkJUIC9GMiAxMC44IFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNzc3LjQgVGQgKFNjaWVuY2VzIFwoQUlIU1wpLCBSR1VIUykgVGogRVQKQlQgL0YzIDkuNSBUZiAwLjY1IDAuNDUgMC4wOCByZyA1Mi4wIDc2Mi45IFRkICgyMDI0KSBUaiBFVApCVCAvRjEgMTAuMyBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDc0Ny45IFRkIChVbml2ZXJzaXR5IFRvcHBlciBhbmQgRGVwYXJ0bWVudCBUb3BwZXIuIFVuaXZlcnNpdHkgaG9ub3VyczogMXN0IFJhbmsgaW4gTmV1cm9sb2d5ICYpIFRqIEVUCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNzMzLjcgVGQgKE5ldXJvc3VyZ2VyeTsgN3RoIFJhbmsgaW4gQW5hdG9teTsgN3RoIFJhbmsgaW4gQmlvY2hlbWlzdHJ5LikgVGogRVQKQlQgL0YyIDExIFRmIDAuMDMgMC4zMiAwLjI4IHJnIDUyLjAgNzA0LjUgVGQgKENFUlRJRklDQVRFUyAmIFJFR0lTVFJBVElPTikgVGogRVQKMC44NSAwLjkwIDAuODggUkcgMC44IHcgNTIgNjk2LjUgbSA1NDMuMjggNjk2LjUgbCBTCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNjgwLjUgVGQgKC0gIFZlc3RpYnVsYXIgUmVoYWJpbGl0YXRpb24gLSBJbnRyb2R1Y3RvcnkgQ2VydGlmaWNhdGlvbiBDb3Vyc2UgXChEZWMgMjAyNVwpLCBLYXRobWFuZHUpIFRqIEVUCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNjY2LjMgVGQgKCAgICBVbml2ZXJzaXR5IFNjaG9vbCBvZiBNZWRpY2FsIFNjaWVuY2VzIC8gTkVQVEEgLyBOZXBhbCBNZWRpY2l0aSAvIERpenppbmVzcyBhbmQgQmFsYW5jZSBSZWhhYikgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCA2NTIuMSBUZCAoICAgIENsaW5pYywgQ2FuYWRhLikgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCA2MzQuOSBUZCAoLSAgVGVtcG9yb21hbmRpYnVsYXIgRGlzb3JkZXIgXChUTURcKTogQXNzZXNzbWVudCBhbmQgTWFuYWdlbWVudCAtIE5FUFRBIFwoTWF5IDIwMjZcKS4pIFRqIEVUCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNjE3LjcgVGQgKC0gIFJlZ2lzdGVyZWQgd2l0aCB0aGUgTmVwYWwgSGVhbHRoIFByb2Zlc3Npb25hbCBDb3VuY2lsIC0gTkhQQyBSZWdpc3RyYXRpb24gTm8uIEEtMjM0NS1QSFkuKSBUaiBFVApCVCAvRjIgMTEgVGYgMC4wMyAwLjMyIDAuMjggcmcgNTIuMCA1OTAuNSBUZCAoQ0xJTklDQUwgU0tJTExTKSBUaiBFVAowLjg1IDAuOTAgMC44OCBSRyAwLjggdyA1MiA1ODIuNSBtIDU0My4yOCA1ODIuNSBsIFMKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCA1NjYuNSBUZCAoQXNzZXNzbWVudCBhbmQgaW5kaXZpZHVhbGlzZWQgdHJlYXRtZW50IHBsYW5uaW5nOyBtYW51YWwgdGhlcmFweTsgZXhlcmNpc2UgdGhlcmFweSBhbmQgaG9tZSkgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCA1NTIuMyBUZCAocHJvZ3JhbW1lczsgZWxlY3Ryb3RoZXJhcHkgXChJRlQsIFRFTlMsIHVsdHJhc291bmRcKTsgc2Vuc29yeSBpbnRlZ3JhdGlvbiB0aGVyYXB5OyBJRVAgZ29hbCkgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCA1MzguMSBUZCAocGxhbm5pbmcgYW5kIG1vbnRobHkgYWN0aXZpdHkgcGxhbnM7IHZlc3RpYnVsYXIgcmVoYWJpbGl0YXRpb247IFRNRCBhc3Nlc3NtZW50IGFuZCBtYW5hZ2VtZW50LikgVGogRVQKQlQgL0YyIDExIFRmIDAuMDMgMC4zMiAwLjI4IHJnIDUyLjAgNTA4LjkgVGQgKExBTkdVQUdFUykgVGogRVQKMC44NSAwLjkwIDAuODggUkcgMC44IHcgNTIgNTAwLjkgbSA1NDMuMjggNTAwLjkgbCBTCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNDg0LjkgVGQgKE1haXRoaWxpLCBOZXBhbGksIEhpbmRpLCBFbmdsaXNoLikgVGogRVQKQlQgL0YyIDExIFRmIDAuMDMgMC4zMiAwLjI4IHJnIDUyLjAgNDU1LjcgVGQgKFJFU0VBUkNIIElOVEVSRVNUUykgVGogRVQKMC44NSAwLjkwIDAuODggUkcgMC44IHcgNTIgNDQ3LjcgbSA1NDMuMjggNDQ3LjcgbCBTCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNDMxLjcgVGQgKFBhZWRpYXRyaWMgYW5kIG5ldXJvIHJlaGFiaWxpdGF0aW9uLCBlc3BlY2lhbGx5IHNlbnNvcnkgaW50ZWdyYXRpb24gZm9yIGNoaWxkcmVuIHdpdGggYXV0aXNtIGFuZCkgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCA0MTcuNSBUZCAoZGV2ZWxvcG1lbnRhbCBkZWxheSwgYW5kIGhvdyB2ZXN0aWJ1bGFyIGFuZCBwcm9wcmlvY2VwdGl2ZSBpbnB1dCBzdXBwb3J0cyBhdHRlbnRpb24sIGpvaW50KSBUaiBFVApCVCAvRjEgMTAuMyBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDQwMy4zIFRkIChhdHRlbnRpb24gYW5kIHBhcnRpY2lwYXRpb24gaW4gaW5jbHVzaXZlIGNsYXNzcm9vbXMuKSBUaiBFVApCVCAvRjEgOC41IFRmIDAuMzYgMC40NSAwLjQzIHJnIDUyIDMwIFRkIChBYXNoaXNoIEt1bWFyIEpoYSAtIE5IUEMgUmVnLiBOby4gQS0yMzQ1LVBIWSkgVGogRVQKQlQgL0YxIDguNSBUZiAwLjM2IDAuNDUgMC40MyByZyA1MDMuMjggMzAgVGQgKFBhZ2UgMiBvZiAyKSBUaiBFVAplbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCAxMAowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1OCAwMDAwMCBuIAowMDAwMDAwMTIxIDAwMDAwIG4gCjAwMDAwMDAxOTEgMDAwMDAgbiAKMDAwMDAwMDI2NiAwMDAwMCBuIAowMDAwMDAwMzQ0IDAwMDAwIG4gCjAwMDAwMDA0OTYgMDAwMDAgbiAKMDAwMDAwNTQ0NyAwMDAwMCBuIAowMDAwMDA1NTk5IDAwMDAwIG4gCnRyYWlsZXIKPDwgL1NpemUgMTAgL1Jvb3QgMSAwIFIgPj4Kc3RhcnR4cmVmCjg0MTYKJSVFT0YK" download="Aashish-Kumar-Jha-CV.pdf">Download CV</a> · <a href="#contact">Contact</a>
+      <a href="#about">About</a> · <a href="#services">Treatments</a> · <a href="#sensory">Sensory integration</a> · <a href="#patients">For patients</a> · <a href="#online">Online consultation</a> · <a href="#certificates">Certificates</a> · <a href="data:application/octet-stream;base64,JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFs2IDAgUiA4IDAgUl0gL0NvdW50IDIgPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAvSGVsdmV0aWNhID4+CmVuZG9iago0IDAgb2JqCjw8IC9UeXBlIC9Gb250IC9TdWJ0eXBlIC9UeXBlMSAvQmFzZUZvbnQgL0hlbHZldGljYS1Cb2xkID4+CmVuZG9iago1IDAgb2JqCjw8IC9UeXBlIC9Gb250IC9TdWJ0eXBlIC9UeXBlMSAvQmFzZUZvbnQgL0hlbHZldGljYS1PYmxpcXVlID4+CmVuZG9iago2IDAgb2JqCjw8IC9UeXBlIC9QYWdlIC9QYXJlbnQgMiAwIFIgL01lZGlhQm94IFswIDAgNTk1LjI4IDg0MS44OV0gL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgMyAwIFIgL0YyIDQgMCBSIC9GMyA1IDAgUiA+PiA+PiAvQ29udGVudHMgNyAwIFIgPj4KZW5kb2JqCjcgMCBvYmoKPDwgL0xlbmd0aCA0ODk5ID4+CnN0cmVhbQpCVCAvRjIgMjYgVGYgMC4wMyAwLjMyIDAuMjggcmcgNTIuMCA3OTMuOSBUZCAoQWFzaGlzaCBLdW1hciBKaGEpIFRqIEVUCkJUIC9GMiAxMS41IFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNzYxLjkgVGQgKENsaW5pY2FsIFBoeXNpb3RoZXJhcGlzdCAtIE5ldXJvLCBQZWRpYXRyaWMgJiBNdXNjdWxvc2tlbGV0YWwgUmVoYWJpbGl0YXRpb24pIFRqIEVUCkJUIC9GMSAxMCBUZiAwLjM2IDAuNDUgMC40MyByZyA1Mi4wIDc0Mi45IFRkIChLb3Rlc2h3b3IsIEthdGhtYW5kdSwgTmVwYWwgIHwgICs5NzcgOTcwMTUyNTkzNyAgfCAgYWFzaGlzaGpoYTA0NkBnbWFpbC5jb20pIFRqIEVUCkJUIC9GMSAxMCBUZiAwLjM2IDAuNDUgMC40MyByZyA1Mi4wIDcyNy45IFRkIChsaW5rZWRpbi5jb20vaW4vYWFzaGlzaC1qaGEtcHQgIHwgIE5IUEMgUmVnaXN0cmF0aW9uIE5vLiBBLTIzNDUtUEhZKSBUaiBFVAowLjAzIDAuMzIgMC4yOCBSRyAyIHcgNTIgNzA4LjkgbSA1NDMuMjggNzA4LjkgbCBTCkJUIC9GMiAxMSBUZiAwLjAzIDAuMzIgMC4yOCByZyA1Mi4wIDY4Mi45IFRkIChQUk9GRVNTSU9OQUwgUFJPRklMRSkgVGogRVQKMC44NSAwLjkwIDAuODggUkcgMC44IHcgNTIgNjc0LjkgbSA1NDMuMjggNjc0LjkgbCBTCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNjU4LjkgVGQgKENsaW5pY2FsIHBoeXNpb3RoZXJhcGlzdCBhbmQgQmFjaGVsb3Igb2YgUGh5c2lvdGhlcmFweSBcKEJQVFwpIGdyYWR1YXRlIG9mIDIwMjQgZnJvbSBBY2hhcnlhKSBUaiBFVApCVCAvRjEgMTAuMyBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDY0NC43IFRkIChJbnN0aXR1dGUgb2YgSGVhbHRoIFNjaWVuY2VzIFwoQUlIU1wpLCBSYWppdiBHYW5kaGkgVW5pdmVyc2l0eSBvZiBIZWFsdGggU2NpZW5jZXMgXChSR1VIU1wpLCB3aGVyZSBJKSBUaiBFVApCVCAvRjEgMTAuMyBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDYzMC41IFRkICh3YXMgYSBVbml2ZXJzaXR5IFRvcHBlciBhbmQgRGVwYXJ0bWVudCBUb3BwZXIuIEN1cnJlbnRseSBwcmFjdGlzaW5nIGF0IE5lbyBIZWFsdGggQ2xpbmljLCkgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCA2MTYuMyBUZCAoTG9raGFudGhhbGkgXChCaGFrdGFwdXJcKSBhbmQgU1NOUyBJbmNsdXNpdmUgU2Nob29sLCBIYWRpZ2F1biBcKEthdGhtYW5kdVwpLCB3aXRoIGVhcmxpZXIgaG9zcGl0YWwpIFRqIEVUCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNjAyLjEgVGQgKGFuZCBzcGVjaWFsaXN0LWNlbnRyZSBleHBlcmllbmNlIGluIEJlbmdhbHVydSwgSW5kaWEuKSBUaiBFVApCVCAvRjEgMTAuMyBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDU4Mi45IFRkIChNeSBwcmFjdGljZSBjb3ZlcnMgYmFjaywgbmVjayBhbmQga25lZSBwYWluLCBzdHJva2UgYW5kIG5ldXJvIHJlaGFiaWxpdGF0aW9uLCBwb3N0LXN1cmdlcnkgYW5kKSBUaiBFVApCVCAvRjEgMTAuMyBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDU2OC43IFRkIChzcG9ydHMgaW5qdXJ5IHJlaGFiaWxpdGF0aW9uLCB2ZXN0aWJ1bGFyIHJlaGFiaWxpdGF0aW9uLCBhbmQgVE1EIFwoamF3IHBhaW5cKS4gQXQgU1NOUyBJbmNsdXNpdmUpIFRqIEVUCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNTU0LjUgVGQgKFNjaG9vbCBJIHN1cHBvcnQgY2hpbGRyZW4gd2l0aCBhdXRpc20sIGNlcmVicmFsIHBhbHN5IGFuZCBkZXZlbG9wbWVudGFsIGRlbGF5IHRocm91Z2ggc2Vuc29yeSkgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCA1NDAuMyBUZCAoaW50ZWdyYXRpb24gdGhlcmFweSBhbmQgaW5kaXZpZHVhbGlzZWQgSUVQIGdvYWwgcGxhbm5pbmcuKSBUaiBFVApCVCAvRjIgMTEgVGYgMC4wMyAwLjMyIDAuMjggcmcgNTIuMCA1MTEuMSBUZCAoUFJPRkVTU0lPTkFMIEVYUEVSSUVOQ0UpIFRqIEVUCjAuODUgMC45MCAwLjg4IFJHIDAuOCB3IDUyIDUwMy4xIG0gNTQzLjI4IDUwMy4xIGwgUwpCVCAvRjIgMTAuOCBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDQ4NS4xIFRkIChQaHlzaW90aGVyYXBpc3QgLSBOZW8gSGVhbHRoIENsaW5pYywgTG9raGFudGhhbGksIEJoYWt0YXB1cikgVGogRVQKQlQgL0YzIDkuNSBUZiAwLjY1IDAuNDUgMC4wOCByZyA1Mi4wIDQ3MC42IFRkIChBcHJpbCAtIFByZXNlbnQpIFRqIEVUCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNDU1LjYgVGQgKE91dHBhdGllbnQgcGh5c2lvdGhlcmFweSBmb3IgbXVzY3Vsb3NrZWxldGFsIHBhaW4sIG5ldXJvbG9naWNhbCBjb25kaXRpb25zLCBwb3N0LXN1cmdlcnkpIFRqIEVUCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNDQxLjQgVGQgKHJlY292ZXJ5IGFuZCBzcG9ydHMgaW5qdXJpZXMsIHdpdGggaW5kaXZpZHVhbGlzZWQgdHJlYXRtZW50IHBsYW5zIGFuZCBob21lIGV4ZXJjaXNlIGd1aWRhbmNlLikgVGogRVQKQlQgL0YyIDEwLjggVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCA0MjAuMiBUZCAoUGh5c2lvdGhlcmFwaXN0IC0gU1NOUyBJbmNsdXNpdmUgU2Nob29sLCBIYWRpZ2F1biwgS2F0aG1hbmR1KSBUaiBFVApCVCAvRjMgOS41IFRmIDAuNjUgMC40NSAwLjA4IHJnIDUyLjAgNDA1LjcgVGQgKE5vdmVtYmVyIC0gUHJlc2VudCkgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCAzOTAuNyBUZCAoU2Vuc29yeSBpbnRlZ3JhdGlvbiB0aGVyYXB5IGFuZCBJRVAgZ29hbCBwbGFubmluZyBmb3IgY2hpbGRyZW4gd2l0aCBhdXRpc20sIGNlcmVicmFsIHBhbHN5IGFuZCkgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCAzNzYuNSBUZCAoZGV2ZWxvcG1lbnRhbCBkZWxheS4gVmVzdGlidWxhciBhbmQgcHJvcHJpb2NlcHRpdmUgd29yayBmb3IgYm9keSBhd2FyZW5lc3MsIGJhbGFuY2UsIGF0dGVudGlvbikgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCAzNjIuMyBUZCAoYW5kIGpvaW50IGF0dGVudGlvbiwgd2l0aCBtb250aGx5IGFjdGl2aXR5IHBsYW5zIHJldmlld2VkIGFsb25nc2lkZSB0ZWFjaGVycywgYmVoYXZpb3VyKSBUaiBFVApCVCAvRjEgMTAuMyBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDM0OC4xIFRkICh0aGVyYXBpc3RzIGFuZCBwYXJlbnRzLikgVGogRVQKQlQgL0YyIDEwLjggVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCAzMjYuOSBUZCAoUGh5c2lvdGhlcmFwaXN0IC0gTmVvIEhlYWx0aCBDbGluaWMsIE5heGFsLCBLYXRobWFuZHUpIFRqIEVUCkJUIC9GMyA5LjUgVGYgMC42NSAwLjQ1IDAuMDggcmcgNTIuMCAzMTIuNCBUZCAoTm92ZW1iZXIgLSBNYXJjaCkgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCAyOTcuNCBUZCAoQ2xpbmljLWJhc2VkIGFzc2Vzc21lbnQgYW5kIHRyZWF0bWVudCBhY3Jvc3MgcGFpbiwgbmV1cm8gYW5kIHBvc3Qtc3VyZ2ljYWwgY2FzZXMuKSBUaiBFVApCVCAvRjIgMTAuOCBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDI3Ni4yIFRkIChBc3Npc3RhbnQgUGh5c2lvdGhlcmFwaXN0IC0gUFJTIE5ldXJvc2NpZW5jZSwgQmVuZ2FsdXJ1LCBJbmRpYSkgVGogRVQKQlQgL0YzIDkuNSBUZiAwLjY1IDAuNDUgMC4wOCByZyA1Mi4wIDI2MS43IFRkICgxMSBKdW4gMjAyNSAtIDExIEp1bCAyMDI1KSBUaiBFVApCVCAvRjEgMTAuMyBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDI0Ni43IFRkIChOZXVyb2xvZ2ljYWwgcmVoYWJpbGl0YXRpb24gaW4gYSBzcGVjaWFsaXN0IG5ldXJvc2NpZW5jZSBzZXR0aW5nLikgVGogRVQKQlQgL0YyIDEwLjggVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCAyMjUuNSBUZCAoUGh5c2lvdGhlcmFweSBBc3Npc3RhbnQgLSBGb3J0aXMgTXVsdGkgU3BlY2lhbHR5IEhvc3BpdGFsLCkgVGogRVQKQlQgL0YyIDEwLjggVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCAyMTEuMCBUZCAoQmVuZ2FsdXJ1LCBJbmRpYSkgVGogRVQKQlQgL0YzIDkuNSBUZiAwLjY1IDAuNDUgMC4wOCByZyA1Mi4wIDE5Ni41IFRkICgxMCBNYXIgMjAyNSAtIDkgSnVuIDIwMjUpIFRqIEVUCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgMTgxLjUgVGQgKElucGF0aWVudCBhbmQgb3V0cGF0aWVudCBwaHlzaW90aGVyYXB5IHN1cHBvcnQgaW4gYSBtdWx0aS1zcGVjaWFsdHkgaG9zcGl0YWwuKSBUaiBFVApCVCAvRjIgMTAuOCBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDE2MC4zIFRkIChQaHlzaW90aGVyYXB5IEFzc2lzdGFudCAtIFN0LiBUaGVyZXNhIEhvc3BpdGFsLCBCZW5nYWx1cnUsKSBUaiBFVApCVCAvRjIgMTAuOCBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDE0NS44IFRkIChJbmRpYSkgVGogRVQKQlQgL0YzIDkuNSBUZiAwLjY1IDAuNDUgMC4wOCByZyA1Mi4wIDEzMS4zIFRkICgxMCBKYW4gMjAyNSAtIDkgTWFyIDIwMjUpIFRqIEVUCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgMTE2LjMgVGQgKEhvc3BpdGFsIHBoeXNpb3RoZXJhcHkgY2FyZSBhY3Jvc3Mgd2FyZHMgYW5kIG91dHBhdGllbnQgY2FzZXMuKSBUaiBFVApCVCAvRjIgMTEgVGYgMC4wMyAwLjMyIDAuMjggcmcgNTIuMCA4Ny4xIFRkIChFRFVDQVRJT04pIFRqIEVUCjAuODUgMC45MCAwLjg4IFJHIDAuOCB3IDUyIDc5LjEgbSA1NDMuMjggNzkuMSBsIFMKQlQgL0YxIDguNSBUZiAwLjM2IDAuNDUgMC40MyByZyA1MiAzMCBUZCAoQWFzaGlzaCBLdW1hciBKaGEgLSBOSFBDIFJlZy4gTm8uIEEtMjM0NS1QSFkpIFRqIEVUCkJUIC9GMSA4LjUgVGYgMC4zNiAwLjQ1IDAuNDMgcmcgNTAzLjI4IDMwIFRkIChQYWdlIDEgb2YgMikgVGogRVQKZW5kc3RyZWFtCmVuZG9iago4IDAgb2JqCjw8IC9UeXBlIC9QYWdlIC9QYXJlbnQgMiAwIFIgL01lZGlhQm94IFswIDAgNTk1LjI4IDg0MS44OV0gL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgMyAwIFIgL0YyIDQgMCBSIC9GMyA1IDAgUiA+PiA+PiAvQ29udGVudHMgOSAwIFIgPj4KZW5kb2JqCjkgMCBvYmoKPDwgL0xlbmd0aCAyNzY1ID4+CnN0cmVhbQpCVCAvRjIgMTAuOCBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDc5MS45IFRkIChCYWNoZWxvciBvZiBQaHlzaW90aGVyYXB5IFwoQlBUXCkgLSBBY2hhcnlhIEluc3RpdHV0ZSBvZiBIZWFsdGgpIFRqIEVUCkJUIC9GMiAxMC44IFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNzc3LjQgVGQgKFNjaWVuY2VzIFwoQUlIU1wpLCBSR1VIUykgVGogRVQKQlQgL0YzIDkuNSBUZiAwLjY1IDAuNDUgMC4wOCByZyA1Mi4wIDc2Mi45IFRkICgyMDI0KSBUaiBFVApCVCAvRjEgMTAuMyBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDc0Ny45IFRkIChVbml2ZXJzaXR5IFRvcHBlciBhbmQgRGVwYXJ0bWVudCBUb3BwZXIuIFVuaXZlcnNpdHkgaG9ub3VyczogMXN0IFJhbmsgaW4gTmV1cm9sb2d5ICYpIFRqIEVUCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNzMzLjcgVGQgKE5ldXJvc3VyZ2VyeTsgN3RoIFJhbmsgaW4gQW5hdG9teTsgN3RoIFJhbmsgaW4gQmlvY2hlbWlzdHJ5LikgVGogRVQKQlQgL0YyIDExIFRmIDAuMDMgMC4zMiAwLjI4IHJnIDUyLjAgNzA0LjUgVGQgKENFUlRJRklDQVRFUyAmIFJFR0lTVFJBVElPTikgVGogRVQKMC44NSAwLjkwIDAuODggUkcgMC44IHcgNTIgNjk2LjUgbSA1NDMuMjggNjk2LjUgbCBTCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNjgwLjUgVGQgKC0gIFZlc3RpYnVsYXIgUmVoYWJpbGl0YXRpb24gLSBJbnRyb2R1Y3RvcnkgQ2VydGlmaWNhdGlvbiBDb3Vyc2UgXChEZWMgMjAyNVwpLCBLYXRobWFuZHUpIFRqIEVUCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNjY2LjMgVGQgKCAgICBVbml2ZXJzaXR5IFNjaG9vbCBvZiBNZWRpY2FsIFNjaWVuY2VzIC8gTkVQVEEgLyBOZXBhbCBNZWRpY2l0aSAvIERpenppbmVzcyBhbmQgQmFsYW5jZSBSZWhhYikgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCA2NTIuMSBUZCAoICAgIENsaW5pYywgQ2FuYWRhLikgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCA2MzQuOSBUZCAoLSAgVGVtcG9yb21hbmRpYnVsYXIgRGlzb3JkZXIgXChUTURcKTogQXNzZXNzbWVudCBhbmQgTWFuYWdlbWVudCAtIE5FUFRBIFwoTWF5IDIwMjZcKS4pIFRqIEVUCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNjE3LjcgVGQgKC0gIFJlZ2lzdGVyZWQgd2l0aCB0aGUgTmVwYWwgSGVhbHRoIFByb2Zlc3Npb25hbCBDb3VuY2lsIC0gTkhQQyBSZWdpc3RyYXRpb24gTm8uIEEtMjM0NS1QSFkuKSBUaiBFVApCVCAvRjIgMTEgVGYgMC4wMyAwLjMyIDAuMjggcmcgNTIuMCA1OTAuNSBUZCAoQ0xJTklDQUwgU0tJTExTKSBUaiBFVAowLjg1IDAuOTAgMC44OCBSRyAwLjggdyA1MiA1ODIuNSBtIDU0My4yOCA1ODIuNSBsIFMKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCA1NjYuNSBUZCAoQXNzZXNzbWVudCBhbmQgaW5kaXZpZHVhbGlzZWQgdHJlYXRtZW50IHBsYW5uaW5nOyBtYW51YWwgdGhlcmFweTsgZXhlcmNpc2UgdGhlcmFweSBhbmQgaG9tZSkgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCA1NTIuMyBUZCAocHJvZ3JhbW1lczsgZWxlY3Ryb3RoZXJhcHkgXChJRlQsIFRFTlMsIHVsdHJhc291bmRcKTsgc2Vuc29yeSBpbnRlZ3JhdGlvbiB0aGVyYXB5OyBJRVAgZ29hbCkgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCA1MzguMSBUZCAocGxhbm5pbmcgYW5kIG1vbnRobHkgYWN0aXZpdHkgcGxhbnM7IHZlc3RpYnVsYXIgcmVoYWJpbGl0YXRpb247IFRNRCBhc3Nlc3NtZW50IGFuZCBtYW5hZ2VtZW50LikgVGogRVQKQlQgL0YyIDExIFRmIDAuMDMgMC4zMiAwLjI4IHJnIDUyLjAgNTA4LjkgVGQgKExBTkdVQUdFUykgVGogRVQKMC44NSAwLjkwIDAuODggUkcgMC44IHcgNTIgNTAwLjkgbSA1NDMuMjggNTAwLjkgbCBTCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNDg0LjkgVGQgKE1haXRoaWxpLCBOZXBhbGksIEhpbmRpLCBFbmdsaXNoLikgVGogRVQKQlQgL0YyIDExIFRmIDAuMDMgMC4zMiAwLjI4IHJnIDUyLjAgNDU1LjcgVGQgKFJFU0VBUkNIIElOVEVSRVNUUykgVGogRVQKMC44NSAwLjkwIDAuODggUkcgMC44IHcgNTIgNDQ3LjcgbSA1NDMuMjggNDQ3LjcgbCBTCkJUIC9GMSAxMC4zIFRmIDAuMDggMC4xMyAwLjEyIHJnIDUyLjAgNDMxLjcgVGQgKFBhZWRpYXRyaWMgYW5kIG5ldXJvIHJlaGFiaWxpdGF0aW9uLCBlc3BlY2lhbGx5IHNlbnNvcnkgaW50ZWdyYXRpb24gZm9yIGNoaWxkcmVuIHdpdGggYXV0aXNtIGFuZCkgVGogRVQKQlQgL0YxIDEwLjMgVGYgMC4wOCAwLjEzIDAuMTIgcmcgNTIuMCA0MTcuNSBUZCAoZGV2ZWxvcG1lbnRhbCBkZWxheSwgYW5kIGhvdyB2ZXN0aWJ1bGFyIGFuZCBwcm9wcmlvY2VwdGl2ZSBpbnB1dCBzdXBwb3J0cyBhdHRlbnRpb24sIGpvaW50KSBUaiBFVApCVCAvRjEgMTAuMyBUZiAwLjA4IDAuMTMgMC4xMiByZyA1Mi4wIDQwMy4zIFRkIChhdHRlbnRpb24gYW5kIHBhcnRpY2lwYXRpb24gaW4gaW5jbHVzaXZlIGNsYXNzcm9vbXMuKSBUaiBFVApCVCAvRjEgOC41IFRmIDAuMzYgMC40NSAwLjQzIHJnIDUyIDMwIFRkIChBYXNoaXNoIEt1bWFyIEpoYSAtIE5IUEMgUmVnLiBOby4gQS0yMzQ1LVBIWSkgVGogRVQKQlQgL0YxIDguNSBUZiAwLjM2IDAuNDUgMC40MyByZyA1MDMuMjggMzAgVGQgKFBhZ2UgMiBvZiAyKSBUaiBFVAplbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCAxMAowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1OCAwMDAwMCBuIAowMDAwMDAwMTIxIDAwMDAwIG4gCjAwMDAwMDAxOTEgMDAwMDAgbiAKMDAwMDAwMDI2NiAwMDAwMCBuIAowMDAwMDAwMzQ0IDAwMDAwIG4gCjAwMDAwMDA0OTYgMDAwMDAgbiAKMDAwMDAwNTQ0NyAwMDAwMCBuIAowMDAwMDA1NTk5IDAwMDAwIG4gCnRyYWlsZXIKPDwgL1NpemUgMTAgL1Jvb3QgMSAwIFIgPj4Kc3RhcnR4cmVmCjg0MTYKJSVFT0YK" download="Aashish-Kumar-Jha-CV.pdf">Download CV</a> · <a href="#contact">Contact</a>
     </span>
   </div>
 </footer>
@@ -1199,7 +1314,7 @@
 
   /* Active nav highlighting */
   var navLinks = document.querySelectorAll("[data-nav]");
-  var sections = ["about","services","patients","online","experience","education","certificates","contact"]
+  var sections = ["about","sensory","services","patients","online","experience","education","certificates","contact"]
     .map(function(id){ return document.getElementById(id); }).filter(Boolean);
   if ("IntersectionObserver" in window && sections.length) {
     var navObs = new IntersectionObserver(function(entries){
