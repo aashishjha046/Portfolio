@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aashish-kumar-jha.vercel.app/sitemap.xml
